@@ -1,0 +1,74 @@
+{
+  "careers": [
+    {
+      "id": 1,
+      "title": "Full-Stack Developer",
+      "matchingSkills": ["javascript", "react", "node", "html", "css", "typescript", "api", "database"],
+      "description": "Build complete web applications from front to back",
+      "nextSkills": ["Docker", "Kubernetes", "GraphQL", "AWS"]
+    },
+    {
+      "id": 2,
+      "title": "Frontend Developer",
+      "matchingSkills": ["html", "css", "javascript", "react", "vue", "angular", "ui", "ux"],
+      "description": "Create beautiful and responsive user interfaces",
+      "nextSkills": ["TypeScript", "Next.js", "Tailwind CSS", "Accessibility"]
+    },
+    {
+      "id": 3,
+      "title": "Backend Developer",
+      "matchingSkills": ["node", "python", "java", "api", "database", "sql", "server", "rest"],
+      "description": "Build robust server-side applications and APIs",
+      "nextSkills": ["Microservices", "Redis", "MongoDB", "System Design"]
+    },
+    {
+      "id": 4,
+      "title": "Data Scientist",
+      "matchingSkills": ["python", "statistics", "machine learning", "data analysis", "pandas", "numpy", "sql"],
+      "description": "Extract insights from data using advanced analytics",
+      "nextSkills": ["TensorFlow", "PyTorch", "Deep Learning", "Big Data"]
+    },
+    {
+      "id": 5,
+      "title": "UX/UI Designer",
+      "matchingSkills": ["design", "figma", "sketch", "ui", "ux", "prototyping", "user research"],
+      "description": "Design intuitive and delightful user experiences",
+      "nextSkills": ["Design Systems", "Framer", "User Testing", "Animation"]
+    },
+    {
+      "id": 6,
+      "title": "DevOps Engineer",
+      "matchingSkills": ["docker", "kubernetes", "ci/cd", "aws", "linux", "terraform", "automation"],
+      "description": "Streamline development and deployment processes",
+      "nextSkills": ["GitOps", "Prometheus", "Grafana", "Service Mesh"]
+    },
+    {
+      "id": 7,
+      "title": "Mobile Developer",
+      "matchingSkills": ["react native", "flutter", "swift", "kotlin", "ios", "android", "mobile"],
+      "description": "Build native and cross-platform mobile applications",
+      "nextSkills": ["ARKit", "App Store Optimization", "Push Notifications", "In-App Purchases"]
+    },
+    {
+      "id": 8,
+      "title": "AI/ML Engineer",
+      "matchingSkills": ["machine learning", "deep learning", "tensorflow", "pytorch", "ai", "neural networks"],
+      "description": "Develop intelligent systems using artificial intelligence",
+      "nextSkills": ["LLMs", "Computer Vision", "NLP", "Reinforcement Learning"]
+    },
+    {
+      "id": 9,
+      "title": "Cloud Architect",
+      "matchingSkills": ["aws", "azure", "gcp", "cloud", "architecture", "scalability", "distributed systems"],
+      "description": "Design and implement scalable cloud infrastructure",
+      "nextSkills": ["Multi-Cloud", "Serverless", "Cost Optimization", "Security"]
+    },
+    {
+      "id": 10,
+      "title": "Product Manager",
+      "matchingSkills": ["product", "strategy", "roadmap", "agile", "scrum", "user research", "analytics"],
+      "description": "Lead product vision and drive business outcomes",
+      "nextSkills": ["A/B Testing", "Product Analytics", "Go-to-Market", "Stakeholder Management"]
+    }
+  ]
+}
